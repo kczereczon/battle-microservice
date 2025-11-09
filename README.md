@@ -67,6 +67,29 @@ POST /api/battle
 
 ## Setup & Running
 
+You can run the project using a traditional PHP environment or with [Laravel Sail](https://laravel.com/docs/sail), Laravel’s built-in Docker environment.
+
+### Option 1: Sail (Recommended for local development)
+
+1. Clone the repository.
+2. Copy `.env.example` to `.env` and configure as needed.
+3. Make sure you have [Docker](https://www.docker.com/get-started/) installed and running.
+4. Start the application with:
+
+   ```
+   ./vendor/bin/sail up
+   ```
+5. The app will be available at http://localhost (or the port you have configured).
+
+*You can run artisan, composer, npm, and other commands via Sail, for example:*
+
+```
+./vendor/bin/sail artisan migrate
+./vendor/bin/sail artisan serve
+```
+
+### Option 2: Native PHP environment
+
 1. Clone the repository.
 2. Install dependencies with `composer install`.
 3. Copy `.env.example` to `.env` and configure as needed.
