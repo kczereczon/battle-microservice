@@ -1,0 +1,22 @@
+{
+  "attacker": {
+    "name": "Warrior",
+    "health": 100,
+    "attack": 15,
+    "defense": 10,
+    "speed": 12,
+    "luck": 5,
+    "criticalChance": 10
+  },
+  "defender": {
+    "name": "Mage",
+    "health": 80,
+    "attack": 20,
+    "defense": 5,
+    "speed": 15,
+    "luck": 8,
+    "criticalChance": 15
+  },
+  "seed": 12345
+}
+
